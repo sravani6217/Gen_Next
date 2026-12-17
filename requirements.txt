@@ -1,0 +1,9 @@
+Flask
+Flask-SQLAlchemy
+Flask-WTF
+Werkzeug
+python-dotenv
+PyPDF2
+python-docx
+boto3
+gunicorn
